@@ -12,16 +12,16 @@ def home(request):
         city = 'indore'
 
     # Base URL to fetch weather data for the given city (you need to append your API key)
-    url = f'https://api.openweathermap.org/data/2.5/weather?q={city}&appid=720fa31bf5c393852dfebab394868034'
+    url = f'https://api.openweathermap.org/data/2.5/weather?q={city}&appid=456854126wedvbndsxcvb74294'
     
     # Parameters to request temperature in metric units (Celsius)
     PARAMS = {'units': 'metric'}
 
     # Your Google Custom Search API Key (keep it secret)
-    API_KEY = 'AIzaSyDTpMMBSarVuzleuYpvFRGOmr7OvOVHCiE'
+    API_KEY = 'asdfghj123456'
 
     # Your Google Custom Search Engine ID
-    SEARCH_ENGINE_ID = '07173613232c64e22'
+    SEARCH_ENGINE_ID = '12245788'
 
     # Prepare query to fetch city-related image from Google Images
     query = city + " 1920x1080"
@@ -74,3 +74,4 @@ def home(request):
             'city': 'indore',
             'exception_occurred': exception_occurred
         })
+
